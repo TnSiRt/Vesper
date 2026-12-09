@@ -36,6 +36,6 @@ flutter pub get
 flutter run
 ```
 <p align="center">
-  <img src="screenshots/home.png" width="280" alt="Home Screen">
+  <img src="screenshots/preview.png" width="280" alt="Home Screen">
   <img src="screenshots/preview1.png" width="280" alt="PDF Reader">
 </p>

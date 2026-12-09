@@ -1,17 +1,62 @@
-# vesper
+cd ~/lifeOS/android/vesper
+git init -b main
 
-A new Flutter project.
+cat << 'EOF' > .gitignore
+.DS_Store
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-preload-cache/
+.pub/
+build/
+.idea/
+*.iml
+*.jks
+*.keystore
+key.properties
+local.properties
+EOF
 
-## Getting Started
+cat << 'EOF' > README.md
+# 📄 Vesper — Android PDF Reader (Flutter)
 
-This project is a starting point for a Flutter application.
+Lightweight, minimalist PDF document reader built with **Flutter** and **Dart**, focused on fast local file access via Android Storage Access Framework (SAF) and smooth native PDF rendering.
 
-A few resources to get you started if this is your first Flutter project:
+## ✨ Features
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- **System File Picker Integration:** Seamless selection of `.pdf` documents from device storage using Android's native document provider (`file_picker`).
+- **Native PDF Rendering:** Hardware-accelerated page rendering and navigation powered by `flutter_pdfview`.
+- **Clean Separation of Concerns:** File system operations and document picking logic are decoupled into a dedicated module (`lib/file_work.dart`) separate from UI presentation (`lib/main.dart`).
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+| :--- | :--- |
+| **Flutter / Dart** | Cross-platform UI & application logic |
+| **`file_picker`** | Native file system access & PDF selection (SAF) |
+| **`flutter_pdfview`** | Native Android PDF rendering engine |
+
+## 📂 Project Structure
+
+```text
+vesper/
+├── lib/
+│   ├── main.dart        # Application entry point & UI views
+│   └── file_work.dart   # File system picking & path handling logic
+├── android/             # Android native configuration & manifest
+└── pubspec.yaml         # Project dependencies & SDK constraints
+```
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com
+cd vesper
+flutter pub get
+flutter run
+```
+EOF
+
+git add .
+git commit -m "feat: initial Vesper PDF reader release"

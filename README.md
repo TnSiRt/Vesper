@@ -10,7 +10,7 @@ Lightweight, minimalist PDF document reader built with **Flutter** and **Dart**,
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
+| Technology | Purpose |изображение
 | :--- | :--- |
 | **Flutter / Dart** | Cross-platform UI & application logic |
 | **`file_picker`** | Native file system access & PDF selection (SAF) |
@@ -35,4 +35,7 @@ cd vesper
 flutter pub get
 flutter run
 ```
-![Preview](screenshots/preview1.png)
+<p align="center">
+  <img src="screenshots/home.png" width="280" alt="Home Screen">
+  <img src="screenshots/preview1.png" width="280" alt="PDF Reader">
+</p>

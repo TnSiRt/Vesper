@@ -35,7 +35,7 @@ vesper/
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com
+git clone https://github.com/TnSiRt/Vesper.git
 cd vesper
 flutter pub get
 flutter run

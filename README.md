@@ -35,4 +35,4 @@ cd vesper
 flutter pub get
 flutter run
 ```
-![Preview](screenshots/preview.png
+![Preview](screenshots/preview1.png)

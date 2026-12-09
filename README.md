@@ -2,6 +2,11 @@
 
 Lightweight, minimalist PDF document reader built with **Flutter** and **Dart**, focused on fast local file access via Android Storage Access Framework (SAF) and smooth native PDF rendering.
 
+<p align="center">
+  <img src="screenshots/preview.png" width="280" alt="Home Screen">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="screenshots/preview1.png" width="280" alt="PDF Reader">
+</p>
+
 ## ✨ Features
 
 - **System File Picker Integration:** Seamless selection of `.pdf` documents from device storage using Android's native document provider (`file_picker`).
@@ -10,7 +15,7 @@ Lightweight, minimalist PDF document reader built with **Flutter** and **Dart**,
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |изображение
+| Technology | Purpose |
 | :--- | :--- |
 | **Flutter / Dart** | Cross-platform UI & application logic |
 | **`file_picker`** | Native file system access & PDF selection (SAF) |
@@ -35,7 +40,3 @@ cd vesper
 flutter pub get
 flutter run
 ```
-<p align="center">
-  <img src="screenshots/preview.png" width="280" alt="Home Screen">
-  <img src="screenshots/preview1.png" width="280" alt="PDF Reader">
-</p>

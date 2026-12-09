@@ -1,24 +1,3 @@
-cd ~/lifeOS/android/vesper
-git init -b main
-
-cat << 'EOF' > .gitignore
-.DS_Store
-.dart_tool/
-.flutter-plugins
-.flutter-plugins-dependencies
-.packages
-.pub-preload-cache/
-.pub/
-build/
-.idea/
-*.iml
-*.jks
-*.keystore
-key.properties
-local.properties
-EOF
-
-cat << 'EOF' > README.md
 # 📄 Vesper — Android PDF Reader (Flutter)
 
 Lightweight, minimalist PDF document reader built with **Flutter** and **Dart**, focused on fast local file access via Android Storage Access Framework (SAF) and smooth native PDF rendering.

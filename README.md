@@ -35,7 +35,4 @@ cd vesper
 flutter pub get
 flutter run
 ```
-EOF
-
-git add .
-git commit -m "feat: initial Vesper PDF reader release"
+![Preview](screenshots/preview.png
